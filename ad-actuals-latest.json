@@ -1,14 +1,6 @@
 [
  {
   "channel": "Amazon",
-  "date": "2026-11-17",
-  "spend": 262.52,
-  "clicks": 256,
-  "orders": 27,
-  "adSales": 742.69
- },
- {
-  "channel": "Amazon",
   "date": "2026-11-18",
   "spend": 314.84,
   "clicks": 267,
@@ -58,25 +50,33 @@
  {
   "channel": "Amazon",
   "date": "2026-11-24",
-  "spend": 267.18,
-  "clicks": 226,
-  "orders": 33,
-  "adSales": 722.58
+  "spend": 268.76,
+  "clicks": 227,
+  "orders": 35,
+  "adSales": 772.54
  },
  {
   "channel": "Amazon",
   "date": "2026-11-25",
   "spend": 156.54,
   "clicks": 136,
-  "orders": 15,
-  "adSales": 354.36
+  "orders": 16,
+  "adSales": 389.35
  },
  {
   "channel": "Amazon",
   "date": "2026-11-26",
-  "spend": 89.81,
-  "clicks": 72,
-  "orders": 12,
-  "adSales": 379.51
+  "spend": 101.81,
+  "clicks": 84,
+  "orders": 17,
+  "adSales": 508.46
+ },
+ {
+  "channel": "Amazon",
+  "date": "2026-11-27",
+  "spend": 155.39,
+  "clicks": 140,
+  "orders": 18,
+  "adSales": 524.81
  }
 ]
