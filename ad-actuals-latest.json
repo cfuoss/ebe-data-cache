@@ -1,14 +1,6 @@
 [
  {
   "channel": "Amazon",
-  "date": "2026-11-18",
-  "spend": 314.84,
-  "clicks": 267,
-  "orders": 30,
-  "adSales": 672.65
- },
- {
-  "channel": "Amazon",
   "date": "2026-11-19",
   "spend": 271.05,
   "clicks": 238,
