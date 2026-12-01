@@ -1,20 +1,6 @@
 [
  {
   "channel": "Amazon",
-  "month": "2026-08",
-  "metric": "activeSubscriptions",
-  "value": 1192,
-  "source": "sophie-sns"
- },
- {
-  "channel": "Amazon",
-  "month": "2026-08",
-  "metric": "subscriptionRevenue",
-  "value": 8948,
-  "source": "sophie-sns"
- },
- {
-  "channel": "Amazon",
   "month": "2026-09",
   "metric": "activeSubscriptions",
   "value": 1248,
@@ -45,14 +31,14 @@
   "channel": "Amazon",
   "month": "2026-11",
   "metric": "activeSubscriptions",
-  "value": 1300,
+  "value": 1297,
   "source": "sophie-sns"
  },
  {
   "channel": "Amazon",
   "month": "2026-11",
   "metric": "subscriptionRevenue",
-  "value": 14770.7,
+  "value": 15241.4,
   "source": "sophie-sns"
  }
 ]
