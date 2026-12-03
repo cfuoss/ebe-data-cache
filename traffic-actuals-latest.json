@@ -1,48 +1,6 @@
 [
  {
   "asin": "B0F2TML2ZX",
-  "date": "2026-11-22",
-  "sessions": 39,
-  "unitsOrdered": 7,
-  "salesAmount": 251.93
- },
- {
-  "asin": "B0GNWN9P1W",
-  "date": "2026-11-22",
-  "sessions": 0,
-  "unitsOrdered": 0,
-  "salesAmount": 0.0
- },
- {
-  "asin": "B0GP2VN4W5",
-  "date": "2026-11-22",
-  "sessions": 182,
-  "unitsOrdered": 17,
-  "salesAmount": 317.83
- },
- {
-  "asin": "B0GZ2Y9TYX",
-  "date": "2026-11-22",
-  "sessions": 54,
-  "unitsOrdered": 10,
-  "salesAmount": 359.9
- },
- {
-  "asin": "B0H12RRFS3",
-  "date": "2026-11-22",
-  "sessions": 37,
-  "unitsOrdered": 11,
-  "salesAmount": 264.89
- },
- {
-  "asin": "B0HF1FS3QM",
-  "date": "2026-11-22",
-  "sessions": 280,
-  "unitsOrdered": 71,
-  "salesAmount": 1703.83
- },
- {
-  "asin": "B0F2TML2ZX",
   "date": "2026-11-23",
   "sessions": 65,
   "unitsOrdered": 8,
@@ -122,8 +80,8 @@
   "asin": "B0HF1FS3QM",
   "date": "2026-11-24",
   "sessions": 381,
-  "unitsOrdered": 74,
-  "salesAmount": 1681.92
+  "unitsOrdered": 73,
+  "salesAmount": 1666.93
  },
  {
   "asin": "B0F2TML2ZX",
@@ -150,8 +108,8 @@
   "asin": "B0GZ2Y9TYX",
   "date": "2026-11-25",
   "sessions": 35,
-  "unitsOrdered": 11,
-  "salesAmount": 383.59
+  "unitsOrdered": 10,
+  "salesAmount": 347.6
  },
  {
   "asin": "B0H12RRFS3",
@@ -164,8 +122,8 @@
   "asin": "B0HF1FS3QM",
   "date": "2026-11-25",
   "sessions": 142,
-  "unitsOrdered": 63,
-  "salesAmount": 1443.91
+  "unitsOrdered": 62,
+  "salesAmount": 1408.92
  },
  {
   "asin": "B0F2TML2ZX",
@@ -199,15 +157,15 @@
   "asin": "B0H12RRFS3",
   "date": "2026-11-26",
   "sessions": 17,
-  "unitsOrdered": 6,
-  "salesAmount": 169.94
+  "unitsOrdered": 7,
+  "salesAmount": 204.93
  },
  {
   "asin": "B0HF1FS3QM",
   "date": "2026-11-26",
   "sessions": 104,
-  "unitsOrdered": 35,
-  "salesAmount": 824.43
+  "unitsOrdered": 34,
+  "salesAmount": 809.44
  },
  {
   "asin": "B0F2TML2ZX",
@@ -290,8 +248,8 @@
   "asin": "B0HF1FS3QM",
   "date": "2026-11-28",
   "sessions": 290,
-  "unitsOrdered": 60,
-  "salesAmount": 1230.22
+  "unitsOrdered": 59,
+  "salesAmount": 1195.25
  },
  {
   "asin": "B0F2TML2ZX",
@@ -332,8 +290,8 @@
   "asin": "B0HF1FS3QM",
   "date": "2026-11-29",
   "sessions": 379,
-  "unitsOrdered": 75,
-  "salesAmount": 1546.83
+  "unitsOrdered": 72,
+  "salesAmount": 1501.86
  },
  {
   "asin": "B0F2TML2ZX",
@@ -367,8 +325,8 @@
   "asin": "B0H12RRFS3",
   "date": "2026-11-30",
   "sessions": 26,
-  "unitsOrdered": 8,
-  "salesAmount": 159.92
+  "unitsOrdered": 7,
+  "salesAmount": 124.93
  },
  {
   "asin": "B0HF1FS3QM",
@@ -409,14 +367,56 @@
   "asin": "B0H12RRFS3",
   "date": "2026-12-01",
   "sessions": 0,
-  "unitsOrdered": 3,
-  "salesAmount": 84.97
+  "unitsOrdered": 4,
+  "salesAmount": 99.96
  },
  {
   "asin": "B0HF1FS3QM",
   "date": "2026-12-01",
   "sessions": 0,
-  "unitsOrdered": 73,
-  "salesAmount": 1904.69
+  "unitsOrdered": 76,
+  "salesAmount": 1969.64
+ },
+ {
+  "asin": "B0F2TML2ZX",
+  "date": "2026-12-02",
+  "sessions": 0,
+  "unitsOrdered": 14,
+  "salesAmount": 453.56
+ },
+ {
+  "asin": "B0GNWN9P1W",
+  "date": "2026-12-02",
+  "sessions": 0,
+  "unitsOrdered": 0,
+  "salesAmount": 0.0
+ },
+ {
+  "asin": "B0GP2VN4W5",
+  "date": "2026-12-02",
+  "sessions": 0,
+  "unitsOrdered": 7,
+  "salesAmount": 128.93
+ },
+ {
+  "asin": "B0GZ2Y9TYX",
+  "date": "2026-12-02",
+  "sessions": 0,
+  "unitsOrdered": 22,
+  "salesAmount": 763.88
+ },
+ {
+  "asin": "B0H12RRFS3",
+  "date": "2026-12-02",
+  "sessions": 0,
+  "unitsOrdered": 20,
+  "salesAmount": 319.8
+ },
+ {
+  "asin": "B0HF1FS3QM",
+  "date": "2026-12-02",
+  "sessions": 0,
+  "unitsOrdered": 92,
+  "salesAmount": 2264.42
  }
 ]
