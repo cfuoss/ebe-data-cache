@@ -45,14 +45,14 @@
   "channel": "Amazon",
   "month": "2026-12",
   "metric": "activeSubscriptions",
-  "value": 1273,
+  "value": 1275,
   "source": "sophie-sns"
  },
  {
   "channel": "Amazon",
   "month": "2026-12",
   "metric": "subscriptionRevenue",
-  "value": 8911.95,
+  "value": 10780.14,
   "source": "sophie-sns"
  }
 ]
